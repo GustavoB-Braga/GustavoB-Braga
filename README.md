@@ -46,7 +46,7 @@ Desenvolvedor em formação com foco na construção de APIs robustas, sistemas 
 📚 Engenharia de Software  
 💻 Especialização prática em Backend Java  
 🧪 Foco atual em Testes Automatizados (JUnit e Mockito)
-
+<!--
 ---
 
 ## 📊 Estatísticas do GitHub
@@ -55,7 +55,7 @@ Desenvolvedor em formação com foco na construção de APIs robustas, sistemas 
   <img height="170em" src="https://github-readme-stats.vercel.app/api?username=GustavoB-Braga&show_icons=true&theme=tokyonight&bg_color=0d1117"/>
   <img height="170em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=GustavoB-Braga&layout=compact&theme=tokyonight&bg_color=0d1117"/>
 </p>
-
+-->
 ---
 
 ## 🎯 Objetivo Profissional
